@@ -9,7 +9,7 @@
 - [下载最新版本](../../releases/latest)
 - [Gitee 发布渠道](https://gitee.com/jerrylinap/xinghuo-davin-unlimited/releases)
 
-当前最新：**v1.9.53**。1.9.50 及更早版本的客户端优先通过 Gitee 接收更新，1.9.51 起双渠道同步支持。
+当前最新：**v1.9.55**。1.9.50 及更早版本的客户端优先通过 Gitee 接收更新，1.9.51 起双渠道同步支持。
 
 ## 许可证与第三方声明
 
